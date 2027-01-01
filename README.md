@@ -2,7 +2,7 @@
 
 **Backend Developer | Software Engineer**
 
-I build the backend and internal tools that CMPC's Forest Protection department uses to plan for and fight wildfires. One calculation that took more than 20 minutes in Excel now takes seconds.
+I build backend services and internal tools for CMPC's Forest Protection department, which uses them to plan for and fight wildfires. One calculation that took more than 20 minutes in Excel now takes seconds.
 
 ### What I work on
 
